@@ -39,13 +39,13 @@
 | AI 사전검수 | 이중차분 기준 **재작업 약 39% 감소, SLA 약 17%p 개선** |
 | 주간 모니터링 | 공휴일 주에 SLA 급락(최저 86.7%), 중복 요청 급증(최고 23.0%) |
 
-![단계별 대기·작업 시간](images/01_stage_wait_vs_work.png)
+![단계별 대기·작업 시간](01_stage_wait_vs_work.png)
 
-![요일별 SLA 준수율](images/02_weekday_sla.png)
+![요일별 SLA 준수율](02_weekday_sla.png)
 
-![이중차분 평행 추세 확인](images/03_did_parallel_trend.png)
+![이중차분 평행 추세 확인](03_did_parallel_trend.png)
 
-![주간 KPI 추이](images/04_weekly_kpi_trend.png)
+![주간 KPI 추이](04_weekly_kpi_trend.png)
 
 ## 개선안
 
