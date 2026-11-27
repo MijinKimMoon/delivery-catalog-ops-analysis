@@ -71,7 +71,7 @@
 | `배달앱_카탈로그운영_분석.ipynb` | 전처리, EDA, 분석, KPI 리포트 자동화 전체 노트북 |
 | `data.zip` | 가상 데이터 CSV 5개와 컬럼 설명(`DATA_DICTIONARY.md`) |
 | `generate_data.py` | 가상 데이터 생성 코드 |
-| `images/` | 주요 차트 |
+| `*.png` | 주요 차트 4개 |
 
 ## 실행 방법 (Google Colab)
 
